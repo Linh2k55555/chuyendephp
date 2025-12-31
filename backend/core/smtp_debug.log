@@ -1,0 +1,180 @@
+SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-2a2f3c65d71sm229637555ad.17 - gsmtp
+
+CLIENT -> SERVER: EHLO localhost
+
+SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2405:4800:5b0c:58d0:8dde:e9b5:187c:b1b7]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+CLIENT -> SERVER: STARTTLS
+
+SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+CLIENT -> SERVER: EHLO localhost
+
+SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2405:4800:5b0c:58d0:8dde:e9b5:187c:b1b7]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+CLIENT -> SERVER: AUTH LOGIN
+
+SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+CLIENT -> SERVER: [credentials hidden]
+SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+CLIENT -> SERVER: [credentials hidden]
+SERVER -> CLIENT: 235 2.7.0 Accepted
+
+CLIENT -> SERVER: MAIL FROM:<YOUR_GMAIL@gmail.com>
+
+SERVER -> CLIENT: 250 2.1.0 OK d9443c01a7336-2a2f3c65d71sm229637555ad.17 - gsmtp
+
+CLIENT -> SERVER: RCPT TO:<linh20051221@gmail.com>
+
+SERVER -> CLIENT: 250 2.1.5 OK d9443c01a7336-2a2f3c65d71sm229637555ad.17 - gsmtp
+
+CLIENT -> SERVER: DATA
+
+SERVER -> CLIENT: 354 Go ahead d9443c01a7336-2a2f3c65d71sm229637555ad.17 - gsmtp
+
+CLIENT -> SERVER: Date: Sat, 27 Dec 2025 10:26:36 +0000
+
+CLIENT -> SERVER: To: linh20051221@gmail.com
+
+CLIENT -> SERVER: From: PHP SHOP <YOUR_GMAIL@gmail.com>
+
+CLIENT -> SERVER: Subject: Ma xac thuc OTP
+
+CLIENT -> SERVER: Message-ID: <l8WrLCI8Q3kLu10W55S4w7o7VUuWmMPqSibMlY9ogo@localhost>
+
+CLIENT -> SERVER: X-Mailer: PHPMailer 7.0.1 (https://github.com/PHPMailer/PHPMailer)
+
+CLIENT -> SERVER: MIME-Version: 1.0
+
+CLIENT -> SERVER: Content-Type: text/html; charset=iso-8859-1
+
+CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+CLIENT -> SERVER: 
+
+CLIENT -> SERVER: 
+
+CLIENT -> SERVER:                 <h3>Mã OTP của bạn</h3>
+
+CLIENT -> SERVER:                 <h1 style='color:red'>703466</h1>
+
+CLIENT -> SERVER:                 <p>Hiệu lực 5 phút</p>
+
+CLIENT -> SERVER:             
+
+CLIENT -> SERVER: 
+
+CLIENT -> SERVER: .
+
+SERVER -> CLIENT: 250 2.0.0 OK  1766831197 d9443c01a7336-2a2f3c65d71sm229637555ad.17 - gsmtp
+
+CLIENT -> SERVER: QUIT
+
+SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-2a2f3c65d71sm229637555ad.17 - gsmtp
+
+SERVER -> CLIENT: 220 smtp.gmail.com ESMTP 98e67ed59e1d1-34e76de1c3csm13430447a91.2 - gsmtp
+
+CLIENT -> SERVER: EHLO localhost
+
+SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2405:4800:5b0c:58d0:8dde:e9b5:187c:b1b7]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+CLIENT -> SERVER: STARTTLS
+
+SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+CLIENT -> SERVER: EHLO localhost
+
+SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2405:4800:5b0c:58d0:8dde:e9b5:187c:b1b7]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+CLIENT -> SERVER: AUTH LOGIN
+
+SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+CLIENT -> SERVER: [credentials hidden]
+SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+CLIENT -> SERVER: [credentials hidden]
+SERVER -> CLIENT: 235 2.7.0 Accepted
+
+CLIENT -> SERVER: MAIL FROM:<YOUR_GMAIL@gmail.com>
+
+SERVER -> CLIENT: 250 2.1.0 OK 98e67ed59e1d1-34e76de1c3csm13430447a91.2 - gsmtp
+
+CLIENT -> SERVER: RCPT TO:<Nguoila21121982@gmail.com>
+
+SERVER -> CLIENT: 250 2.1.5 OK 98e67ed59e1d1-34e76de1c3csm13430447a91.2 - gsmtp
+
+CLIENT -> SERVER: DATA
+
+SERVER -> CLIENT: 354 Go ahead 98e67ed59e1d1-34e76de1c3csm13430447a91.2 - gsmtp
+
+CLIENT -> SERVER: Date: Sat, 27 Dec 2025 15:28:39 +0000
+
+CLIENT -> SERVER: To: Nguoila21121982@gmail.com
+
+CLIENT -> SERVER: From: PHP SHOP <YOUR_GMAIL@gmail.com>
+
+CLIENT -> SERVER: Subject: Ma xac thuc OTP
+
+CLIENT -> SERVER: Message-ID: <pJAquX3PfzWAiVpZJ6rKB5XznpbMekOHVAsdhD4t8@localhost>
+
+CLIENT -> SERVER: X-Mailer: PHPMailer 7.0.1 (https://github.com/PHPMailer/PHPMailer)
+
+CLIENT -> SERVER: MIME-Version: 1.0
+
+CLIENT -> SERVER: Content-Type: text/html; charset=iso-8859-1
+
+CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+CLIENT -> SERVER: 
+
+CLIENT -> SERVER: 
+
+CLIENT -> SERVER:                 <h3>Mã OTP của bạn</h3>
+
+CLIENT -> SERVER:                 <h1 style='color:red'>539877</h1>
+
+CLIENT -> SERVER:                 <p>Hiệu lực 5 phút</p>
+
+CLIENT -> SERVER:             
+
+CLIENT -> SERVER: 
+
+CLIENT -> SERVER: .
+
+SERVER -> CLIENT: 250 2.0.0 OK  1766849320 98e67ed59e1d1-34e76de1c3csm13430447a91.2 - gsmtp
+
+CLIENT -> SERVER: QUIT
+
+SERVER -> CLIENT: 221 2.0.0 closing connection 98e67ed59e1d1-34e76de1c3csm13430447a91.2 - gsmtp
+
